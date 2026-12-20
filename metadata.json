@@ -1,0 +1,6 @@
+{
+  "name": "Land Acquisition AI Assistant",
+  "description": "A clean cold-calling assistant that helps non-native English speakers talk with U.S. land sellers using browser-tab incoming seller audio capture, a separate echo-protected caller microphone channel, live transcripts, short natural American English reply suggestions, and next questions.",
+  "requestFramePermissions": ["display-capture", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
